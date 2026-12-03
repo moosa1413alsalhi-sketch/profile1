@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موسى محمد الصالحي | الصفحة الشخصية</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Cairo & Tajawal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                            dark: '#0a2312'
+                        },
+                        gold: {
+                            400: '#facc15',
+                            500: '#eab308',
+                            600: '#ca8a04',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Cairo', 'Tajawal', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', 'Tajawal', sans-serif;
+        }
+        .hero-pattern {
+            background-color: #0d381e;
+            background-image: radial-gradient(#15803d 1px, transparent 1px), radial-gradient(#15803d 1px, #0d381e 1px);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .dark .glass-card {
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 min-h-screen transition-colors duration-300 flex flex-col justify-between selection:bg-brand-600 selection:text-white">
+
+    <!-- Top Navbar Controls -->
+    <header class="fixed top-0 left-0 right-0 z-50 p-4">
+        <div class="max-w-4xl mx-auto flex justify-between items-center">
+            <!-- Logo / Badge -->
+            <div class="flex items-center space-x-2 space-x-reverse bg-white/80 dark:bg-slate-900/80 backdrop-blur-md px-4 py-2 rounded-full shadow-sm border border-slate-200 dark:border-slate-800">
+                <i class="fa-solid fa-graduation-cap text-brand-600 dark:text-brand-500 text-lg"></i>
+                <span class="text-xs font-bold text-slate-700 dark:text-slate-200">الملف المهني</span>
+            </div>
+
+            <!-- Dark Mode Toggle Button -->
+            <button id="themeToggle" class="p-3 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md rounded-full shadow-md text-slate-700 dark:text-amber-400 hover:scale-110 active:scale-95 transition-all border border-slate-200 dark:border-slate-800" title="تبديل المظهر">
+                <i id="themeIcon" class="fa-solid fa-moon text-lg"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="w-full max-w-4xl mx-auto px-4 pt-12 pb-12 flex-grow">
+
+        <!-- Main Card Wrapper -->
+        <div class="relative mt-8 rounded-3xl overflow-hidden shadow-2xl glass-card transition-all duration-300">
+            
+            <!-- Banner Section -->
+            <div class="h-48 md:h-60 hero-pattern relative flex items-center justify-center p-6 text-center">
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black/60"></div>
+                <!-- Subtle Decorative Shapes -->
+                <div class="absolute top-4 right-6 w-24 h-24 bg-brand-500/10 rounded-full blur-xl"></div>
+                <div class="absolute bottom-4 left-6 w-32 h-32 bg-gold-500/10 rounded-full blur-2xl"></div>
+
+                <div class="relative z-10 text-white max-w-md">
+                    <span class="inline-block px-3 py-1 rounded-full text-xs font-medium bg-white/20 backdrop-blur-md border border-white/30 text-amber-300 mb-2">
+                        المملكة العربية السعودية 🇸🇦
+                    </span>
+                    <h2 class="text-sm md:text-base font-medium opacity-90 tracking-wide">
+                        إدارة تعليم الشرقية | مدرسة محمد بن عبد الوهاب الابتدائية
+                    </h2>
+                </div>
+            </div>
+
+            <!-- Profile Info Section -->
+            <div class="px-6 md:px-10 pb-10 relative">
+                
+                <!-- Avatar Picture -->
+                <div class="flex justify-center -mt-20 md:-mt-24 mb-6 relative z-20">
+                    <div class="relative group">
+                        <div class="w-36 h-36 md:w-44 md:h-44 rounded-full border-4 border-white dark:border-slate-900 shadow-2xl overflow-hidden bg-slate-200 dark:bg-slate-800 flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
+                            <img src="1793713021495.jpeg" 
+                                 onerror="this.onerror=null; this.src='https://placehold.co/300x300/15803d/ffffff?text=%D8%A3.+%D9%85%D9%88%D8%B3%D9%89+%D8%A7%D9%84%D8%B5%D8%A7%D9%84%D8%AD%D9%8A';" 
+                                 alt="الأستاذ موسى محمد الصالحي" 
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <span class="absolute bottom-2 right-2 bg-emerald-500 text-white p-2 rounded-full border-2 border-white dark:border-slate-900 shadow-md" title="نشط">
+                            <i class="fa-solid fa-check text-xs block"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Name and Main Title -->
+                <div class="text-center space-y-2">
+                    <h1 class="text-2xl md:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+                        موسى محمد الصالحي
+                    </h1>
+                    <p class="text-slate-600 dark:text-slate-400 font-medium text-sm md:text-base">
+                        معلم لغة إنجليزية | منسق وسفير ثقافة مؤسسية
+                    </p>
+                </div>
+
+                <!-- Roles & Badges Section -->
+                <div class="mt-8 flex flex-wrap justify-center gap-3">
+                    <div class="flex items-center space-x-2 space-x-reverse bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800/50 text-emerald-800 dark:text-emerald-300 px-4 py-2 rounded-2xl shadow-sm text-sm font-semibold transition-all hover:scale-105">
+                        <i class="fa-solid fa-language text-emerald-600 dark:text-emerald-400"></i>
+                        <span>معلم مادة اللغة الإنجليزية</span>
+                    </div>
+
+                    <div class="flex items-center space-x-2 space-x-reverse bg-blue-50 dark:bg-blue-950/50 border border-blue-200 dark:border-blue-800/50 text-blue-800 dark:text-blue-300 px-4 py-2 rounded-2xl shadow-sm text-sm font-semibold transition-all hover:scale-105">
+                        <i class="fa-solid fa-diagram-project text-blue-600 dark:text-blue-400"></i>
+                        <span>منسق الاتصال المؤسسي</span>
+                    </div>
+
+                    <div class="flex items-center space-x-2 space-x-reverse bg-amber-50 dark:bg-amber-950/50 border border-amber-200 dark:border-amber-800/50 text-amber-800 dark:text-amber-300 px-4 py-2 rounded-2xl shadow-sm text-sm font-semibold transition-all hover:scale-105">
+                        <i class="fa-solid fa-award text-amber-600 dark:text-amber-400"></i>
+                        <span>سفير الثقافة المؤسسية</span>
+                    </div>
+                </div>
+
+                <!-- Divider -->
+                <div class="my-10 border-t border-slate-200 dark:border-slate-800/80 w-3/4 mx-auto"></div>
+
+                <!-- About Me Section -->
+                <div class="max-w-2xl mx-auto space-y-6">
+                    <div class="flex items-center justify-center space-x-2 space-x-reverse text-brand-700 dark:text-brand-400 mb-4">
+                        <i class="fa-solid fa-quote-right text-2xl"></i>
+                        <h3 class="text-xl font-bold text-slate-800 dark:text-slate-100">نبذة عني</h3>
+                    </div>
+
+                    <div class="bg-white/60 dark:bg-slate-900/60 rounded-2xl p-6 border border-slate-100 dark:border-slate-800/60 shadow-sm text-center space-y-4 text-slate-700 dark:text-slate-300 leading-relaxed text-base md:text-lg">
+                        <p class="font-semibold text-slate-800 dark:text-slate-200">
+                            معلم شغوف بالابتكار وتطوير أساليب التعلم 📚💡
+                        </p>
+                        <p>
+                            مهتم بالتقنية، التنسيق والتصميم، وأبحث دائماً عن أفكار تترك أثراً.
+                        </p>
+                        <p class="text-brand-800 dark:text-brand-400 font-medium pt-2 border-t border-slate-200/50 dark:border-slate-800/50">
+                            "أؤمن بأن التعلم رحلة مستمرة وأن البساطة والإتقان يصنعان الفارق ✨"
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Divider -->
+                <div class="my-10 border-t border-slate-200 dark:border-slate-800/80 w-3/4 mx-auto"></div>
+
+                <!-- Contact Section -->
+                <div class="max-w-xl mx-auto space-y-6">
+                    <h3 class="text-xl font-bold text-center text-slate-800 dark:text-slate-100 flex items-center justify-center space-x-2 space-x-reverse">
+                        <i class="fa-solid fa-address-card text-brand-600 dark:text-brand-500"></i>
+                        <span>معلومات التواصل</span>
+                    </h3>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        
+                        <!-- Email Card -->
+                        <div class="bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200 dark:border-slate-800 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+                            <div class="flex items-center space-x-3 space-x-reverse mb-3">
+                                <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/50 text-red-600 dark:text-red-400 flex items-center justify-center">
+                                    <i class="fa-solid fa-envelope text-lg"></i>
+                                </div>
+                                <div class="overflow-hidden">
+                                    <span class="text-xs text-slate-400 block font-medium">البريد الإلكتروني</span>
+                                    <span class="text-xs md:text-sm font-bold text-slate-700 dark:text-slate-200 truncate block" dir="ltr">moosa1413alsalhi@gmail.com</span>
+                                </div>
+                            </div>
+                            <div class="flex gap-2">
+                                <a href="mailto:moosa1413alsalhi@gmail.com" class="flex-1 text-center py-2 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 rounded-xl text-xs font-bold transition-colors">
+                                    مراسلة
+                                </a>
+                                <button onclick="copyToClipboard('moosa1413alsalhi@gmail.com', 'تم نسخ البريد الإلكتروني!')" class="px-3 py-2 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 rounded-xl text-xs font-bold transition-colors" title="نسخ البريد">
+                                    <i class="fa-regular fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Phone Card -->
+                        <div class="bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200 dark:border-slate-800 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+                            <div class="flex items-center space-x-3 space-x-reverse mb-3">
+                                <div class="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+                                    <i class="fa-solid fa-phone text-lg"></i>
+                                </div>
+                                <div>
+                                    <span class="text-xs text-slate-400 block font-medium">رقم الجوال</span>
+                                    <span class="text-sm font-bold text-slate-700 dark:text-slate-200 block" dir="ltr">054 370 4602</span>
+                                </div>
+                            </div>
+                            <div class="flex gap-2">
+                                <a href="tel:0543704602" class="flex-1 text-center py-2 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 rounded-xl text-xs font-bold transition-colors">
+                                    اتصال
+                                </a>
+                                <button onclick="copyToClipboard('0543704602', 'تم نسخ رقم الهاتف!')" class="px-3 py-2 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 rounded-xl text-xs font-bold transition-colors" title="نسخ الرقم">
+                                    <i class="fa-regular fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Direct WhatsApp Action Button -->
+                    <a href="https://wa.me/966543704602" target="_blank" class="w-full py-3.5 bg-emerald-600 hover:bg-emerald-700 active:scale-98 text-white font-bold rounded-2xl shadow-lg shadow-emerald-600/20 flex items-center justify-center space-x-2 space-x-reverse transition-all text-base">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                        <span>التواصل الفوري عبر واتساب</span>
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-6 text-center text-xs text-slate-500 dark:text-slate-400 border-t border-slate-200/60 dark:border-slate-800/60">
+        <p>© 2026 جميع الحقوق محفوظة - الأستاذ موسى محمد الصالحي</p>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-slate-900 text-white dark:bg-white dark:text-slate-900 px-6 py-3 rounded-2xl shadow-2xl text-sm font-bold flex items-center space-x-2 space-x-reverse opacity-0 pointer-events-none transition-all duration-300 z-50">
+        <i class="fa-solid fa-circle-check text-emerald-400 dark:text-emerald-600"></i>
+        <span id="toastMessage">تم النسخ بنجاح!</span>
+    </div>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        // Dark Mode Logic
+        const themeToggleBtn = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+            themeIcon.classList.replace('fa-moon', 'fa-sun');
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            document.documentElement.classList.toggle('dark');
+            if (document.documentElement.classList.contains('dark')) {
+                themeIcon.classList.replace('fa-moon', 'fa-sun');
+            } else {
+                themeIcon.classList.replace('fa-sun', 'fa-moon');
+            }
+        });
+
+        // Copy to Clipboard Logic with Toast Notification
+        function copyToClipboard(text, message) {
+            const el = document.createElement('textarea');
+            el.value = text;
+            document.body.appendChild(el);
+            el.select();
+            document.execCommand('copy');
+            document.body.removeChild(el);
+
+            showToast(message);
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toastMessage');
+            
+            toastMsg.innerText = msg;
+            toast.classList.remove('opacity-0', 'pointer-events-none');
+            toast.classList.add('opacity-100', '-translate-y-2');
+
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'pointer-events-none');
+                toast.classList.remove('opacity-100', '-translate-y-2');
+            }, 2500);
+        }
+    </script>
+</body>
+</html>
